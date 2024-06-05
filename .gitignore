@@ -1,0 +1,36 @@
+# OS system files
+.DS_Store
+Thumbs.db
+desktop.ini
+Icon?
+
+# Office temporary/lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+~$*.pdf
+
+# Archives & compressed files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+~*
+
+# Editor/project settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Backups & old files
+*.bak
+*.old
+
+# Jupyter/Notebook checkpoints (if used)
+.ipynb_checkpoints/
